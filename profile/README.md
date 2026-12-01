@@ -1,15 +1,16 @@
 <p align="center">
-<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/86ff9e69-a3ea-4b23-8a99-0e1263a057a5" />
+<img width="2172" height="724" alt="CapSolver" src="https://github.com/user-attachments/assets/86ff9e69-a3ea-4b23-8a99-0e1263a057a5" />
+</p>
 
 
 <p align="center">
-  Fast, reliable CAPTCHA solving APIs and developer tools for automation, testing, and data workflows.
+  AI-powered CAPTCHA solving and image recognition for developers building web scraping, browser automation, and AI workflows.
 </p>
 
 <p align="center">
   <a href="https://www.capsolver.com/"><strong>Get Started</strong></a>
   ·
-  <a href="https://docs.capsolver.com/">Documentation</a>
+  <a href="https://docs.capsolver.com/en/">Documentation</a>
   ·
   <a href="https://dashboard.capsolver.com/">Dashboard</a>
   ·
@@ -81,7 +82,7 @@
     <td width="33%" valign="top">
       <h3>📚 Documentation</h3>
       <p>Follow implementation guides, task references, examples, and troubleshooting resources.</p>
-      <p><a href="https://docs.capsolver.com/"><strong>Browse documentation →</strong></a></p>
+      <p><a href="https://docs.capsolver.com/en/"><strong>Browse documentation →</strong></a></p>
     </td>
   </tr>
 </table>
@@ -92,9 +93,9 @@ Building AI agents, MCP integrations, or agent automation workflows? Visit **[ca
 
 | Package | Purpose | Install |
 | --- | --- | --- |
-| [capsolver-core](https://github.com/capsolver-ai/capsolver-core) | Core Python SDK for browser automation | `pip install capsolver-core` |
-| [capsolver-agent](https://github.com/capsolver-ai/capsolver-agent) | Tools for AI agents and automation frameworks | `pip install capsolver-agent` |
-| [capsolver-mcp](https://github.com/capsolver-ai/capsolver-mcp) | MCP server for compatible AI clients | `pip install capsolver-mcp` |
+| [capsolver-mcp](https://github.com/capsolver-ai/capsolver-mcp) | CAPTCHA solving and image recognition for Claude, Cursor, Codex, and other compatible MCP clients | `python -m pip install --upgrade capsolver-mcp` |
+
+Supports major CAPTCHA types, including reCAPTCHA, Cloudflare Turnstile, AWS WAF, Geetest, and more, plus image recognition. Follow the [MCP Getting Started guide](https://docs.capsolver.com/en/guide/mcp/getting-started/) to configure your client.
 
 <p align="center">
   <a href="https://github.com/capsolver-ai"><strong>Explore the CapSolver AI organization →</strong></a>
@@ -104,7 +105,8 @@ Building AI agents, MCP integrations, or agent automation workflows? Visit **[ca
 
 - [Getting Started](https://docs.capsolver.com/en/guide/getting-started/)
 - [API Documentation](https://docs.capsolver.com/en/guide/api-server/)
-- [AI Agent Documentation](https://docs.capsolver.com/en/guide/ai/capsolver-for-ai-agents/)
+- [MCP Documentation](https://docs.capsolver.com/en/guide/mcp/overview/)
+- [MCP Troubleshooting](https://docs.capsolver.com/en/guide/mcp/troubleshooting/)
 - [Product Overview](https://www.capsolver.com/products)
 - [Blog](https://www.capsolver.com/blog)
 - [Service Status](https://status.capsolver.com/)
@@ -134,7 +136,7 @@ Building AI agents, MCP integrations, or agent automation workflows? Visit **[ca
       <p><a href="https://www.capsolver.com/"><strong>Open live chat →</strong></a></p>
     </td>
     <td width="33%" valign="top">
-      <h3>🟣 Slack</h3>
+      <h3>🤝 Business Inquiries</h3>
       <p>Contact our team for partnership and business inquiries.</p>
       <p><a href="mailto:lola@capsolver.com"><strong>lola@capsolver.com →</strong></a></p>
     </td>
